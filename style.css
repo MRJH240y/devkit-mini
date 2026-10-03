@@ -1,0 +1,155 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  background: #0f172a;
+  color: #e2e8f0;
+}
+header {
+  background: linear-gradient(90deg, #0ea5e9, #2563eb);
+  color: white;
+  text-align: center;
+  padding: 20px;
+  font-size: 26px;
+  letter-spacing: 1px;
+}
+nav {
+  display: flex;
+  justify-content: center;
+  background: #020617;
+  border-bottom: 1px solid #1e293b;
+}
+nav button {
+  border: none;
+  background: none;
+  padding: 15px 25px;
+  cursor: pointer;
+  font-size: 15px;
+  color: #94a3b8;
+  transition: 0.3s;
+}
+nav button:hover {
+  color: #38bdf8;
+  transform: translateY(-2px);
+}
+.section {
+  display: none;
+  padding: 30px;
+  animation: fadeIn 0.4s ease;
+}
+.active {
+  display: block;
+}
+.card {
+  background: #020617;
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+  margin-bottom: 25px;
+  border: 1px solid #1e293b;
+}
+.card h2 {
+  margin-top: 0;
+  color: #38bdf8;
+}
+.months {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 12px;
+}
+.months div {
+  background: linear-gradient(135deg, #0ea5e9, #2563eb);
+  padding: 15px;
+  text-align: center;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.months div:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px #38bdf8;
+}
+input, select {
+  padding: 10px;
+  margin: 5px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+}
+button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #0ea5e9;
+  color: white;
+  transition: 0.3s;
+}
+button:hover {
+  background: #38bdf8;
+}
+.todo-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 8px 0;
+  padding: 10px;
+  background: #020617;
+  border-radius: 8px;
+  border: 1px solid #1e293b;
+}
+.todo-item span {
+  cursor: pointer;
+}
+.done {
+  text-decoration: line-through;
+  color: #64748b;
+}
+@keyframes fadeIn {
+  from {opacity: 0; transform: translateY(10px);} 
+  to {opacity: 1; transform: translateY(0);} 
+}
+
+.planner-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.planner-header h2 {
+  margin: 0;
+  text-align: center;
+  flex: 1;
+}
+
+.planner-header button {
+  min-width: 50px;
+}
+
+.monthly-todo-form {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 25px;
+  flex-wrap: wrap;
+}
+
+.monthly-todo-form input[type="text"] {
+  flex: 1;
+  min-width: 200px;
+}
+
+.monthly-todo-form input[type="date"] {
+  min-width: 150px;
+}
+
+#monthlyTodoList h3 {
+  margin-top: 25px;
+  margin-bottom: 10px;
+  color: #38bdf8;
+}
+
+#monthlyTodoList .todo-item {
+  background: #0f172a;
+}

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Monthly ToDo - DevKit Mini</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>📅 Monthly ToDo</header>
+
+<main>
+
+<div class="card">
+
+  <div class="planner-header">
+
+    <button id="prevYear">←</button>
+
+    <h2 id="plannerTitle">Monthly ToDo</h2>
+
+    <button id="nextYear">→</button>
+
+  </div>
+
+  <div class="monthly-todo-form">
+
+    <input
+      type="text"
+      id="monthlyTodoInput"
+      placeholder="Add task..."
+    >
+
+    <input
+      type="date"
+      id="monthlyTodoDate"
+    >
+
+    <button id="addMonthlyTodo">
+      Add
+    </button>
+
+  </div>
+
+  <div id="monthlyTodoList"></div>
+
+</div>
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>
